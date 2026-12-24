@@ -15,7 +15,7 @@ https://mcp.genesiscomputing.io/mcp
 - **AI usage:** a monthly allowance is included. Your Genesis account page shows how much is left and when it resets.
 - **When you're not using it:** your Genesis goes to sleep, and wakes when you come back. Waking can take a minute or two.
 - **Signing up:** use Google or an email and password. New accounts verify a mobile number once.
-- **Your data:** use sample or non-sensitive data. The trial agreement says trial data is not treated as confidential, and asks you not to submit personal, sensitive, confidential or regulated data.
+- **Your data:** use sample or non-sensitive data. The trial agreement says trial data is not treated as confidential, and that you must not submit personal, sensitive, confidential or regulated data.
 - **After the trial, or for real workloads:** [contact Genesis](https://genesiscomputing.com) about a full deployment, including in your own environment.
 
 ## Claude Code
